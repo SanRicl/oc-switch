@@ -1,0 +1,10 @@
+# Nunca versionar chaves ou configuração local
+*.env
+*.env.local
+config.json
+
+# Artefatos de build
+build/
+dist/
+.DS_Store
+Thumbs.db
