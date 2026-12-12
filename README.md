@@ -191,5 +191,15 @@ A versão atual é **v1.0.0**. Cada release publica:
 
 ## Licença
 
-Sem licença definida até o momento. O código-fonte é mantido em repositório
-privado; este repositório distribui apenas os binários e a documentação.
+**PolyForm Strict License 1.0.0** — você pode **usar** o OCSwitch para fins
+não comerciais (uso pessoal, estudo, hobby, pesquisa etc.). Você **não pode**:
+
+- usar para fins comerciais;
+- copiar, replicar ou distribuir o app ou os arquivos;
+- modificar o app ou criar trabalhos derivados.
+
+É uma licença **proprietária** (não é open source). Uso comercial exige uma
+licença separada com o autor. Para indicar o app a alguém, compartilhe o link
+desta página — não redistribua o executável.
+
+Texto completo: [LICENSE.md](LICENSE.md).
